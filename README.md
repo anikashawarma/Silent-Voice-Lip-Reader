@@ -134,8 +134,4 @@ Key sources include:
 
 If you use or reference this work, please cite:
 
-> Aggarwal, M., Sharma, A., & Satyam. *A Silent Voice: A Deep Learning Approach for Real-Time Lipreading*. Bennett University, 2025.
-
----
-
-Would you like me to tailor this README for **GitHub (with Markdown badges, installation guide, and usage instructions)** or for a **research repository / university submission** style (clean academic formatting)?
+> Sharma, A., Aggarwal, M., & Satyam. *A Silent Voice: A Deep Learning Approach for Real-Time Lipreading*. Bennett University, 2025.
