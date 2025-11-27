@@ -5,6 +5,15 @@
 **A Silent Voice** is a deep learning-based research project aimed at enhancing communication accessibility for the deaf and hearing-impaired community through **automated lipreading**.
 Unlike traditional lipreading systems trained on clean and structured datasets, this study moves toward **real-world, live video scenarios**, addressing the challenges of noisy, imperfect conditions.
 
+---
+## 🧰 Tools & Libraries
+
+* **Python**, **TensorFlow/Keras**
+* **OpenCV**, **FFmpeg**, **ImageIO**
+* **NumPy**, **Matplotlib**, **Scikit-learn**
+  
+----
+
 ## 🔬 Methodology
 
 ### 🧩 Dataset
@@ -90,25 +99,6 @@ Additional Metrics:
 
 ---
 
-## 🚧 Limitations & Future Work
-
-Challenges and planned improvements include:
-
-* ⏱️ Real-time deployment and reduced inference latency.
-* 🌍 Training on more diverse and noisy real-world datasets.
-* 🧩 Speaker adaptation for personalized lipreading.
-* 🔊 Exploring **multimodal fusion** (visual + audio cues).
-* 💡 Extending beyond sentence-level structured speech to natural conversation.
-
----
-
-## 🧰 Tools & Libraries
-
-* **Python**, **TensorFlow/Keras**
-* **OpenCV**, **FFmpeg**, **ImageIO**
-* **NumPy**, **Matplotlib**, **Scikit-learn**
-
----
 
 ## 🧑‍💻 Authors
 
